@@ -1,0 +1,26 @@
+# === EDIT THESE PATHS TO MATCH YOUR SYSTEM ===
+data_dir: "C:/Users/cano_/Dropbox/RA/universidades/py/image_processing/raw/test4_screenshots_2000_2026"
+metadata_file: "C:/Users/cano_/Dropbox/RA/universidades/py/image_processing/raw/test4_screenshots_2000_2026/metadata_2000_2026.json"
+output_dir: "C:/Users/cano_/Dropbox/RA/universidades/py/image_processing/out/test4_screenshots_2000_2026"
+
+# Processing settings`
+batch_size: 16          # images per batch (reduce if OOM)
+num_workers: 4          # parallel CPU workers for I/O
+device: "cpu"          # "cuda" or "cpu"
+
+# Layer-specific settings
+ocr:
+  languages: ["es", "en"]
+  confidence_threshold: 0.3
+  gpu: false
+
+person_detection:
+  model: "yolo11m.pt"       # acuracy-speed: yolo11m.pt - yolo11s.pt - yolo11n.pt
+  confidence: 0.35
+
+face_analysis:
+  backends: ["retinaface"]  # DeepFace detector backend
+  actions: ["age", "gender", "race"]
+
+scene_detection:
+  model: "resnet50"         # places365 scene classifier

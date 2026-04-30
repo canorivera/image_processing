@@ -1,0 +1,525 @@
+{
+  "full_text": "Lttp:Iwww lím edu mxl JUN JUL AUG 1318 captures 05 12 Dac 12 Fet 2026 2018 2019 2020 About this capture 1400x700 Demo Image La vida en el LFM RECLUTAMIENTO PARA SU INFORMACION ENSENANZA SUPERIOR CONTACTO CARTABLE NUMÉRIQUE Ciclo Escolar 201 8 - 201 9 LFM CARTABLENUMÉRIQUE LFMD LYCÉE FRANCO-MEXICAIN We have not been able to archive the video associated with this Acceso rápido LFM Síguenos Email Pro C Vie Scolaire U Éduscol 0 GRR C Le Bulletin officiel 0 Contacto Deja tus comentarios Léducation à l'environnement Instituciones francesas en México",
+  "blocks": [
+    {
+      "text": "Lttp:Iwww lím edu mxl",
+      "confidence": 0.36,
+      "bbox": [
+        134,
+        6,
+        261,
+        6,
+        261,
+        24,
+        134,
+        24
+      ]
+    },
+    {
+      "text": "JUN",
+      "confidence": 0.99,
+      "bbox": [
+        1633,
+        5,
+        1661,
+        5,
+        1661,
+        17,
+        1633,
+        17
+      ]
+    },
+    {
+      "text": "JUL",
+      "confidence": 1.0,
+      "bbox": [
+        1669,
+        3,
+        1693,
+        3,
+        1693,
+        17,
+        1669,
+        17
+      ]
+    },
+    {
+      "text": "AUG",
+      "confidence": 0.994,
+      "bbox": [
+        1703,
+        3,
+        1733,
+        3,
+        1733,
+        17,
+        1703,
+        17
+      ]
+    },
+    {
+      "text": "1318 captures",
+      "confidence": 0.798,
+      "bbox": [
+        133,
+        31,
+        221,
+        31,
+        221,
+        47,
+        133,
+        47
+      ]
+    },
+    {
+      "text": "05",
+      "confidence": 1.0,
+      "bbox": [
+        1666,
+        18,
+        1696,
+        18,
+        1696,
+        42,
+        1666,
+        42
+      ]
+    },
+    {
+      "text": "12 Dac",
+      "confidence": 0.356,
+      "bbox": [
+        139,
+        47,
+        171,
+        47,
+        171,
+        61,
+        139,
+        61
+      ]
+    },
+    {
+      "text": "12 Fet 2026",
+      "confidence": 0.593,
+      "bbox": [
+        197,
+        47,
+        251,
+        47,
+        251,
+        61,
+        197,
+        61
+      ]
+    },
+    {
+      "text": "2018",
+      "confidence": 1.0,
+      "bbox": [
+        1629,
+        45,
+        1661,
+        45,
+        1661,
+        61,
+        1629,
+        61
+      ]
+    },
+    {
+      "text": "2019",
+      "confidence": 0.832,
+      "bbox": [
+        1667,
+        47,
+        1697,
+        47,
+        1697,
+        61,
+        1667,
+        61
+      ]
+    },
+    {
+      "text": "2020",
+      "confidence": 0.999,
+      "bbox": [
+        1703,
+        47,
+        1733,
+        47,
+        1733,
+        61,
+        1703,
+        61
+      ]
+    },
+    {
+      "text": "About this capture",
+      "confidence": 0.58,
+      "bbox": [
+        1749,
+        51,
+        1829,
+        51,
+        1829,
+        63,
+        1749,
+        63
+      ]
+    },
+    {
+      "text": "1400x700 Demo Image",
+      "confidence": 0.638,
+      "bbox": [
+        15,
+        129,
+        173,
+        129,
+        173,
+        149,
+        15,
+        149
+      ]
+    },
+    {
+      "text": "La vida en el LFM",
+      "confidence": 0.605,
+      "bbox": [
+        807,
+        177,
+        1039,
+        177,
+        1039,
+        213,
+        807,
+        213
+      ]
+    },
+    {
+      "text": "RECLUTAMIENTO",
+      "confidence": 0.999,
+      "bbox": [
+        1085,
+        375,
+        1225,
+        375,
+        1225,
+        395,
+        1085,
+        395
+      ]
+    },
+    {
+      "text": "PARA SU INFORMACION",
+      "confidence": 0.63,
+      "bbox": [
+        473,
+        385,
+        637,
+        385,
+        637,
+        403,
+        473,
+        403
+      ]
+    },
+    {
+      "text": "ENSENANZA SUPERIOR",
+      "confidence": 0.799,
+      "bbox": [
+        473,
+        437,
+        633,
+        437,
+        633,
+        453,
+        473,
+        453
+      ]
+    },
+    {
+      "text": "CONTACTO",
+      "confidence": 0.714,
+      "bbox": [
+        473,
+        487,
+        553,
+        487,
+        553,
+        503,
+        473,
+        503
+      ]
+    },
+    {
+      "text": "CARTABLE NUMÉRIQUE",
+      "confidence": 0.988,
+      "bbox": [
+        780,
+        538,
+        1068,
+        538,
+        1068,
+        568,
+        780,
+        568
+      ]
+    },
+    {
+      "text": "Ciclo Escolar 201 8 - 201 9",
+      "confidence": 0.315,
+      "bbox": [
+        779,
+        572,
+        1069,
+        572,
+        1069,
+        593,
+        779,
+        593
+      ]
+    },
+    {
+      "text": "LFM CARTABLENUMÉRIQUE",
+      "confidence": 0.939,
+      "bbox": [
+        768,
+        598,
+        992,
+        598,
+        992,
+        625,
+        768,
+        625
+      ]
+    },
+    {
+      "text": "LFMD",
+      "confidence": 0.36,
+      "bbox": [
+        824,
+        786,
+        1019,
+        786,
+        1019,
+        867,
+        824,
+        867
+      ]
+    },
+    {
+      "text": "LYCÉE FRANCO-MEXICAIN",
+      "confidence": 0.892,
+      "bbox": [
+        833,
+        859,
+        1015,
+        859,
+        1015,
+        875,
+        833,
+        875
+      ]
+    },
+    {
+      "text": "We have not been able to archive",
+      "confidence": 0.815,
+      "bbox": [
+        623,
+        921,
+        863,
+        921,
+        863,
+        941,
+        623,
+        941
+      ]
+    },
+    {
+      "text": "the video associated with this",
+      "confidence": 0.716,
+      "bbox": [
+        633,
+        941,
+        851,
+        941,
+        851,
+        959,
+        633,
+        959
+      ]
+    },
+    {
+      "text": "Acceso rápido LFM",
+      "confidence": 0.798,
+      "bbox": [
+        450,
+        1174,
+        622,
+        1174,
+        622,
+        1198,
+        450,
+        1198
+      ]
+    },
+    {
+      "text": "Síguenos",
+      "confidence": 1.0,
+      "bbox": [
+        1006,
+        1171,
+        1094,
+        1171,
+        1094,
+        1203,
+        1006,
+        1203
+      ]
+    },
+    {
+      "text": "Email Pro C",
+      "confidence": 0.633,
+      "bbox": [
+        463,
+        1207,
+        549,
+        1207,
+        549,
+        1227,
+        463,
+        1227
+      ]
+    },
+    {
+      "text": "Vie Scolaire U",
+      "confidence": 0.471,
+      "bbox": [
+        693,
+        1207,
+        793,
+        1207,
+        793,
+        1227,
+        693,
+        1227
+      ]
+    },
+    {
+      "text": "Éduscol 0",
+      "confidence": 0.705,
+      "bbox": [
+        463,
+        1231,
+        537,
+        1231,
+        537,
+        1249,
+        463,
+        1249
+      ]
+    },
+    {
+      "text": "GRR C",
+      "confidence": 0.422,
+      "bbox": [
+        691,
+        1231,
+        747,
+        1231,
+        747,
+        1249,
+        691,
+        1249
+      ]
+    },
+    {
+      "text": "Le Bulletin officiel 0",
+      "confidence": 0.544,
+      "bbox": [
+        461,
+        1253,
+        603,
+        1253,
+        603,
+        1273,
+        461,
+        1273
+      ]
+    },
+    {
+      "text": "Contacto",
+      "confidence": 1.0,
+      "bbox": [
+        693,
+        1257,
+        757,
+        1257,
+        757,
+        1273,
+        693,
+        1273
+      ]
+    },
+    {
+      "text": "Deja tus comentarios",
+      "confidence": 0.785,
+      "bbox": [
+        461,
+        1277,
+        604,
+        1277,
+        604,
+        1297,
+        461,
+        1297
+      ]
+    },
+    {
+      "text": "Léducation à l'environnement",
+      "confidence": 0.814,
+      "bbox": [
+        693,
+        1278,
+        891,
+        1278,
+        891,
+        1295,
+        693,
+        1295
+      ]
+    },
+    {
+      "text": "Instituciones francesas en",
+      "confidence": 0.924,
+      "bbox": [
+        469,
+        1325,
+        643,
+        1325,
+        643,
+        1341,
+        469,
+        1341
+      ]
+    },
+    {
+      "text": "México",
+      "confidence": 1.0,
+      "bbox": [
+        453,
+        1343,
+        503,
+        1343,
+        503,
+        1359,
+        453,
+        1359
+      ]
+    }
+  ],
+  "image_height": 1433,
+  "image_width": 1861
+}

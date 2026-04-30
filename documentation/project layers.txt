@@ -1,0 +1,23 @@
+LAYER 0: Raw screenshots (PNG)
+    │
+LAYER 1: Pre-processing (run once per image)
+    ├─ 1a. OCR / text extraction → text JSON
+    ├─ 1b. Person detection → bounding boxes JSON
+    ├─ 1c. Object / scene detection → labels JSON
+    ├─ 1d. Layout / structural analysis → structure JSON
+    │
+LAYER 2: Enrichment (run once, consumes Layer 1)
+    ├─ 2a. Face analysis (crops from 1b) → age, gender, skin tone JSON
+    ├─ 2b. Person context classification (crops from 1b + 1c) → role labels
+    ├─ 2c. NLP text classification (from 1a) → topic/sentiment labels
+    ├─ 2d. Color & visual features (raw image) → palette, density
+    │
+LAYER 3: Measure extraction (lightweight, consumes Layers 1-2)
+    ├─ 3a. Keyword/regex matching (from 1a) → binary flags
+    ├─ 3b. Gendered language analysis (from 1a) → scores
+    ├─ 3c. Aggregated people stats (from 2a, 2b) → ratios
+    ├─ 3d. Scene/object aggregation (from 1c) → binary flags
+    ├─ 3e. Layout feature aggregation (from 1d) → counts, flags
+    │
+LAYER 4: Assembly
+    └─ Merge all Layer 3 outputs → one row per university-year

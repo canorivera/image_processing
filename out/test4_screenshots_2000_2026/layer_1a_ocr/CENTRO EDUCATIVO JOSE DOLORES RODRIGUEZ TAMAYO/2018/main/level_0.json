@@ -1,0 +1,1169 @@
+{
+  "full_text": "2023 5About this UInicio Oferta educativa Admisiones Familia CERT Alumnos CERT sustentable Contacto CERT Ingresa a tuperfil de Agendar una cita con un Registro 2022 aspirante asesor Crecer es CERT puedes explorai aue interesen encontra inspii descubrimie cambien tu vida V el mundo Admisiones Ciencias_Biológicas_Y de la Salud Ciencias_Sociales_y_Humanidades Posgrados FisioteRAPIA Familià CERT JOSE SEBASTIAN HERRERA MAY Tecnologías RITA ANDREA MAGAÑA SANDOVAL Mantenimiento ALEJANDRA TORRES PERALTA Contr Escolar YAHAIRA MARISOL MAGAÑA EK Fisioterapia MARIO ALBERTO AKE FLORES JOSÉ ISMAEL KU CHUC Mantenimiento MIGUEL ALEJANDRO DIAZ UICAB Enfermería YARELY ESTHER CHI TZUN Administración Finanzas ANA ROSA SANTAMARIA Cont Escolar ERIKA ISABEL CHAN ZAPATA Control Escolar Ticul Yucatán Ticul ciudadubicada sur de Yucatán. Es un polo desarrollo social, cultural economico cuenta población aproximada de 40 mil habitantes famoso por su fabricación de calzado y alfarería Conoce Ticul CAMPUS TICUL BIBLIOTECA VIRTUAL OFERTA EDUCATIVA 9994.10.58.86 PERFIL DE ASPIRANTE ADMISIONES CERT contacto@certedu.mx SCHOOL WEB FAMILIA CERT CertTicul CERT ISEN LIC; PRIMARIA CONTACTC CertTicul CIENCIAS DE LA SALUD CIENCIAS SOCIALES posible estado",
+  "blocks": [
+    {
+      "text": "2023 5About this",
+      "confidence": 0.312,
+      "bbox": [
+        1699,
+        42,
+        1793,
+        42,
+        1793,
+        67,
+        1699,
+        67
+      ]
+    },
+    {
+      "text": "UInicio",
+      "confidence": 0.55,
+      "bbox": [
+        703,
+        108,
+        747,
+        108,
+        747,
+        122,
+        703,
+        122
+      ]
+    },
+    {
+      "text": "Oferta educativa",
+      "confidence": 0.674,
+      "bbox": [
+        758,
+        108,
+        877,
+        108,
+        877,
+        122,
+        758,
+        122
+      ]
+    },
+    {
+      "text": "Admisiones",
+      "confidence": 0.884,
+      "bbox": [
+        909,
+        108,
+        994,
+        108,
+        994,
+        122,
+        909,
+        122
+      ]
+    },
+    {
+      "text": "Familia CERT",
+      "confidence": 0.675,
+      "bbox": [
+        1022,
+        108,
+        1112,
+        108,
+        1112,
+        122,
+        1022,
+        122
+      ]
+    },
+    {
+      "text": "Alumnos",
+      "confidence": 0.998,
+      "bbox": [
+        1127,
+        108,
+        1192,
+        108,
+        1192,
+        122,
+        1127,
+        122
+      ]
+    },
+    {
+      "text": "CERT sustentable",
+      "confidence": 0.88,
+      "bbox": [
+        1219,
+        108,
+        1343,
+        108,
+        1343,
+        122,
+        1219,
+        122
+      ]
+    },
+    {
+      "text": "Contacto",
+      "confidence": 0.998,
+      "bbox": [
+        1357,
+        108,
+        1426,
+        108,
+        1426,
+        122,
+        1357,
+        122
+      ]
+    },
+    {
+      "text": "CERT",
+      "confidence": 0.997,
+      "bbox": [
+        364,
+        91,
+        554,
+        91,
+        554,
+        160,
+        364,
+        160
+      ]
+    },
+    {
+      "text": "Ingresa a tuperfil de",
+      "confidence": 0.886,
+      "bbox": [
+        441,
+        1413,
+        678,
+        1413,
+        678,
+        1453,
+        441,
+        1453
+      ]
+    },
+    {
+      "text": "Agendar una cita con un",
+      "confidence": 0.627,
+      "bbox": [
+        1250,
+        1411,
+        1529,
+        1411,
+        1529,
+        1451,
+        1250,
+        1451
+      ]
+    },
+    {
+      "text": "Registro 2022",
+      "confidence": 0.996,
+      "bbox": [
+        895,
+        1432,
+        1054,
+        1432,
+        1054,
+        1461,
+        895,
+        1461
+      ]
+    },
+    {
+      "text": "aspirante",
+      "confidence": 0.82,
+      "bbox": [
+        505,
+        1449,
+        614,
+        1449,
+        614,
+        1478,
+        505,
+        1478
+      ]
+    },
+    {
+      "text": "asesor",
+      "confidence": 1.0,
+      "bbox": [
+        1353,
+        1450,
+        1426,
+        1450,
+        1426,
+        1468,
+        1353,
+        1468
+      ]
+    },
+    {
+      "text": "Crecer",
+      "confidence": 0.993,
+      "bbox": [
+        48,
+        1692,
+        148,
+        1692,
+        148,
+        1725,
+        48,
+        1725
+      ]
+    },
+    {
+      "text": "es",
+      "confidence": 1.0,
+      "bbox": [
+        48,
+        1738,
+        85,
+        1738,
+        85,
+        1763,
+        48,
+        1763
+      ]
+    },
+    {
+      "text": "CERT puedes explorai",
+      "confidence": 0.579,
+      "bbox": [
+        65,
+        1906,
+        220,
+        1906,
+        220,
+        1931,
+        65,
+        1931
+      ]
+    },
+    {
+      "text": "aue",
+      "confidence": 0.967,
+      "bbox": [
+        263,
+        1911,
+        294,
+        1911,
+        294,
+        1925,
+        263,
+        1925
+      ]
+    },
+    {
+      "text": "interesen",
+      "confidence": 1.0,
+      "bbox": [
+        313,
+        1911,
+        382,
+        1911,
+        382,
+        1925,
+        313,
+        1925
+      ]
+    },
+    {
+      "text": "encontra",
+      "confidence": 1.0,
+      "bbox": [
+        389,
+        1911,
+        453,
+        1911,
+        453,
+        1925,
+        389,
+        1925
+      ]
+    },
+    {
+      "text": "inspii",
+      "confidence": 0.494,
+      "bbox": [
+        573,
+        1911,
+        617,
+        1911,
+        617,
+        1925,
+        573,
+        1925
+      ]
+    },
+    {
+      "text": "descubrimie",
+      "confidence": 0.698,
+      "bbox": [
+        766,
+        1911,
+        856,
+        1911,
+        856,
+        1925,
+        766,
+        1925
+      ]
+    },
+    {
+      "text": "cambien tu vida V el mundo",
+      "confidence": 0.722,
+      "bbox": [
+        57,
+        1932,
+        256,
+        1932,
+        256,
+        1951,
+        57,
+        1951
+      ]
+    },
+    {
+      "text": "Admisiones",
+      "confidence": 1.0,
+      "bbox": [
+        384,
+        2070,
+        470,
+        2070,
+        470,
+        2085,
+        384,
+        2085
+      ]
+    },
+    {
+      "text": "Ciencias_Biológicas_Y de la Salud",
+      "confidence": 0.486,
+      "bbox": [
+        640,
+        2070,
+        873,
+        2070,
+        873,
+        2089,
+        640,
+        2089
+      ]
+    },
+    {
+      "text": "Ciencias_Sociales_y_Humanidades",
+      "confidence": 0.624,
+      "bbox": [
+        967,
+        2070,
+        1204,
+        2070,
+        1204,
+        2089,
+        967,
+        2089
+      ]
+    },
+    {
+      "text": "Posgrados",
+      "confidence": 0.999,
+      "bbox": [
+        1378,
+        2070,
+        1456,
+        2070,
+        1456,
+        2089,
+        1378,
+        2089
+      ]
+    },
+    {
+      "text": "FisioteRAPIA",
+      "confidence": 0.383,
+      "bbox": [
+        1303,
+        2427,
+        1393,
+        2427,
+        1393,
+        2445,
+        1303,
+        2445
+      ]
+    },
+    {
+      "text": "Familià",
+      "confidence": 0.572,
+      "bbox": [
+        256,
+        3682,
+        808,
+        3682,
+        808,
+        3828,
+        256,
+        3828
+      ]
+    },
+    {
+      "text": "CERT",
+      "confidence": 0.97,
+      "bbox": [
+        334,
+        3803,
+        734,
+        3803,
+        734,
+        3949,
+        334,
+        3949
+      ]
+    },
+    {
+      "text": "JOSE SEBASTIAN HERRERA MAY",
+      "confidence": 0.603,
+      "bbox": [
+        773,
+        4082,
+        1075,
+        4082,
+        1075,
+        4107,
+        773,
+        4107
+      ]
+    },
+    {
+      "text": "Tecnologías",
+      "confidence": 1.0,
+      "bbox": [
+        820,
+        4117,
+        902,
+        4117,
+        902,
+        4136,
+        820,
+        4136
+      ]
+    },
+    {
+      "text": "RITA ANDREA MAGAÑA SANDOVAL",
+      "confidence": 0.993,
+      "bbox": [
+        757,
+        4149,
+        1092,
+        4149,
+        1092,
+        4178,
+        757,
+        4178
+      ]
+    },
+    {
+      "text": "Mantenimiento",
+      "confidence": 0.773,
+      "bbox": [
+        867,
+        4188,
+        978,
+        4188,
+        978,
+        4203,
+        867,
+        4203
+      ]
+    },
+    {
+      "text": "ALEJANDRA TORRES",
+      "confidence": 0.997,
+      "bbox": [
+        786,
+        4225,
+        974,
+        4225,
+        974,
+        4250,
+        786,
+        4250
+      ]
+    },
+    {
+      "text": "PERALTA",
+      "confidence": 0.614,
+      "bbox": [
+        980,
+        4230,
+        1057,
+        4230,
+        1057,
+        4245,
+        980,
+        4245
+      ]
+    },
+    {
+      "text": "Contr",
+      "confidence": 1.0,
+      "bbox": [
+        867,
+        4259,
+        911,
+        4259,
+        911,
+        4278,
+        867,
+        4278
+      ]
+    },
+    {
+      "text": "Escolar",
+      "confidence": 1.0,
+      "bbox": [
+        925,
+        4259,
+        978,
+        4259,
+        978,
+        4278,
+        925,
+        4278
+      ]
+    },
+    {
+      "text": "YAHAIRA MARISOL MAGAÑA EK",
+      "confidence": 0.981,
+      "bbox": [
+        773,
+        4296,
+        1079,
+        4296,
+        1079,
+        4325,
+        773,
+        4325
+      ]
+    },
+    {
+      "text": "Fisioterapia",
+      "confidence": 0.847,
+      "bbox": [
+        879,
+        4331,
+        965,
+        4331,
+        965,
+        4349,
+        879,
+        4349
+      ]
+    },
+    {
+      "text": "MARIO ALBERTO AKE FLORES",
+      "confidence": 0.857,
+      "bbox": [
+        786,
+        4367,
+        1063,
+        4367,
+        1063,
+        4397,
+        786,
+        4397
+      ]
+    },
+    {
+      "text": "JOSÉ ISMAEL KU CHUC",
+      "confidence": 0.765,
+      "bbox": [
+        815,
+        4439,
+        1033,
+        4439,
+        1033,
+        4468,
+        815,
+        4468
+      ]
+    },
+    {
+      "text": "Mantenimiento",
+      "confidence": 0.977,
+      "bbox": [
+        867,
+        4477,
+        978,
+        4477,
+        978,
+        4492,
+        867,
+        4492
+      ]
+    },
+    {
+      "text": "MIGUEL ALEJANDRO DIAZ UICAB",
+      "confidence": 0.714,
+      "bbox": [
+        765,
+        4514,
+        1079,
+        4514,
+        1079,
+        4539,
+        765,
+        4539
+      ]
+    },
+    {
+      "text": "Enfermería",
+      "confidence": 0.994,
+      "bbox": [
+        883,
+        4549,
+        961,
+        4549,
+        961,
+        4563,
+        883,
+        4563
+      ]
+    },
+    {
+      "text": "YARELY ESTHER CHI TZUN",
+      "confidence": 0.879,
+      "bbox": [
+        803,
+        4585,
+        1046,
+        4585,
+        1046,
+        4610,
+        803,
+        4610
+      ]
+    },
+    {
+      "text": "Administración",
+      "confidence": 0.916,
+      "bbox": [
+        829,
+        4620,
+        940,
+        4620,
+        940,
+        4635,
+        829,
+        4635
+      ]
+    },
+    {
+      "text": "Finanzas",
+      "confidence": 0.986,
+      "bbox": [
+        950,
+        4620,
+        1015,
+        4620,
+        1015,
+        4639,
+        950,
+        4639
+      ]
+    },
+    {
+      "text": "ANA ROSA SANTAMARIA",
+      "confidence": 0.653,
+      "bbox": [
+        807,
+        4657,
+        1037,
+        4657,
+        1037,
+        4682,
+        807,
+        4682
+      ]
+    },
+    {
+      "text": "Cont",
+      "confidence": 1.0,
+      "bbox": [
+        867,
+        4691,
+        906,
+        4691,
+        906,
+        4710,
+        867,
+        4710
+      ]
+    },
+    {
+      "text": "Escolar",
+      "confidence": 1.0,
+      "bbox": [
+        925,
+        4691,
+        978,
+        4691,
+        978,
+        4710,
+        925,
+        4710
+      ]
+    },
+    {
+      "text": "ERIKA ISABEL CHAN ZAPATA",
+      "confidence": 0.927,
+      "bbox": [
+        790,
+        4728,
+        1058,
+        4728,
+        1058,
+        4757,
+        790,
+        4757
+      ]
+    },
+    {
+      "text": "Control Escolar",
+      "confidence": 0.997,
+      "bbox": [
+        867,
+        4763,
+        978,
+        4763,
+        978,
+        4781,
+        867,
+        4781
+      ]
+    },
+    {
+      "text": "Ticul",
+      "confidence": 0.857,
+      "bbox": [
+        887,
+        4854,
+        962,
+        4854,
+        962,
+        4887,
+        887,
+        4887
+      ]
+    },
+    {
+      "text": "Yucatán",
+      "confidence": 0.998,
+      "bbox": [
+        866,
+        4892,
+        983,
+        4892,
+        983,
+        4925,
+        866,
+        4925
+      ]
+    },
+    {
+      "text": "Ticul",
+      "confidence": 0.998,
+      "bbox": [
+        292,
+        4985,
+        336,
+        4985,
+        336,
+        4999,
+        292,
+        4999
+      ]
+    },
+    {
+      "text": "ciudadubicada",
+      "confidence": 0.973,
+      "bbox": [
+        384,
+        4985,
+        495,
+        4985,
+        495,
+        4999,
+        384,
+        4999
+      ]
+    },
+    {
+      "text": "sur de",
+      "confidence": 0.997,
+      "bbox": [
+        510,
+        4985,
+        558,
+        4985,
+        558,
+        5004,
+        510,
+        5004
+      ]
+    },
+    {
+      "text": "Yucatán. Es un polo",
+      "confidence": 0.76,
+      "bbox": [
+        634,
+        4983,
+        782,
+        4983,
+        782,
+        5007,
+        634,
+        5007
+      ]
+    },
+    {
+      "text": "desarrollo social, cultural",
+      "confidence": 0.806,
+      "bbox": [
+        800,
+        4985,
+        978,
+        4985,
+        978,
+        5004,
+        800,
+        5004
+      ]
+    },
+    {
+      "text": "economico",
+      "confidence": 0.999,
+      "bbox": [
+        992,
+        4989,
+        1074,
+        4989,
+        1074,
+        5004,
+        992,
+        5004
+      ]
+    },
+    {
+      "text": "cuenta",
+      "confidence": 0.974,
+      "bbox": [
+        1106,
+        4989,
+        1158,
+        4989,
+        1158,
+        5004,
+        1106,
+        5004
+      ]
+    },
+    {
+      "text": "población aproximada de 40 mil habitantes",
+      "confidence": 0.913,
+      "bbox": [
+        1217,
+        4980,
+        1529,
+        4980,
+        1529,
+        5006,
+        1217,
+        5006
+      ]
+    },
+    {
+      "text": "famoso por su fabricación de calzado y alfarería",
+      "confidence": 0.745,
+      "bbox": [
+        749,
+        5010,
+        1091,
+        5010,
+        1091,
+        5029,
+        749,
+        5029
+      ]
+    },
+    {
+      "text": "Conoce Ticul",
+      "confidence": 0.946,
+      "bbox": [
+        875,
+        5081,
+        969,
+        5081,
+        969,
+        5096,
+        875,
+        5096
+      ]
+    },
+    {
+      "text": "CAMPUS TICUL",
+      "confidence": 0.869,
+      "bbox": [
+        636,
+        5199,
+        747,
+        5199,
+        747,
+        5218,
+        636,
+        5218
+      ]
+    },
+    {
+      "text": "BIBLIOTECA VIRTUAL",
+      "confidence": 0.6,
+      "bbox": [
+        963,
+        5199,
+        1116,
+        5199,
+        1116,
+        5218,
+        963,
+        5218
+      ]
+    },
+    {
+      "text": "OFERTA EDUCATIVA",
+      "confidence": 0.736,
+      "bbox": [
+        1294,
+        5199,
+        1439,
+        5199,
+        1439,
+        5218,
+        1294,
+        5218
+      ]
+    },
+    {
+      "text": "9994.10.58.86",
+      "confidence": 0.777,
+      "bbox": [
+        657,
+        5224,
+        760,
+        5224,
+        760,
+        5243,
+        657,
+        5243
+      ]
+    },
+    {
+      "text": "PERFIL DE ASPIRANTE",
+      "confidence": 0.614,
+      "bbox": [
+        963,
+        5224,
+        1120,
+        5224,
+        1120,
+        5243,
+        963,
+        5243
+      ]
+    },
+    {
+      "text": "ADMISIONES",
+      "confidence": 0.973,
+      "bbox": [
+        1294,
+        5224,
+        1389,
+        5224,
+        1389,
+        5243,
+        1294,
+        5243
+      ]
+    },
+    {
+      "text": "CERT",
+      "confidence": 0.997,
+      "bbox": [
+        379,
+        5206,
+        572,
+        5206,
+        572,
+        5281,
+        379,
+        5281
+      ]
+    },
+    {
+      "text": "contacto@certedu.mx",
+      "confidence": 0.761,
+      "bbox": [
+        657,
+        5249,
+        822,
+        5249,
+        822,
+        5268,
+        657,
+        5268
+      ]
+    },
+    {
+      "text": "SCHOOL WEB",
+      "confidence": 0.89,
+      "bbox": [
+        963,
+        5249,
+        1066,
+        5249,
+        1066,
+        5268,
+        963,
+        5268
+      ]
+    },
+    {
+      "text": "FAMILIA CERT",
+      "confidence": 0.557,
+      "bbox": [
+        1294,
+        5249,
+        1397,
+        5249,
+        1397,
+        5268,
+        1294,
+        5268
+      ]
+    },
+    {
+      "text": "CertTicul",
+      "confidence": 0.716,
+      "bbox": [
+        657,
+        5274,
+        726,
+        5274,
+        726,
+        5293,
+        657,
+        5293
+      ]
+    },
+    {
+      "text": "CERT ISEN LIC; PRIMARIA",
+      "confidence": 0.518,
+      "bbox": [
+        963,
+        5274,
+        1145,
+        5274,
+        1145,
+        5293,
+        963,
+        5293
+      ]
+    },
+    {
+      "text": "CONTACTC",
+      "confidence": 0.887,
+      "bbox": [
+        1294,
+        5274,
+        1376,
+        5274,
+        1376,
+        5289,
+        1294,
+        5289
+      ]
+    },
+    {
+      "text": "CertTicul",
+      "confidence": 0.407,
+      "bbox": [
+        657,
+        5299,
+        722,
+        5299,
+        722,
+        5314,
+        657,
+        5314
+      ]
+    },
+    {
+      "text": "CIENCIAS DE LA SALUD",
+      "confidence": 0.743,
+      "bbox": [
+        1294,
+        5295,
+        1464,
+        5295,
+        1464,
+        5314,
+        1294,
+        5314
+      ]
+    },
+    {
+      "text": "CIENCIAS SOCIALES",
+      "confidence": 0.723,
+      "bbox": [
+        1294,
+        5320,
+        1439,
+        5320,
+        1439,
+        5339,
+        1294,
+        5339
+      ]
+    },
+    {
+      "text": "posible",
+      "confidence": 1.0,
+      "bbox": [
+        45,
+        1773,
+        160,
+        1764,
+        161,
+        1801,
+        46,
+        1810
+      ]
+    },
+    {
+      "text": "estado",
+      "confidence": 1.0,
+      "bbox": [
+        562,
+        4987,
+        616,
+        4983,
+        618,
+        4999,
+        564,
+        5004
+      ]
+    }
+  ],
+  "image_height": 5368,
+  "image_width": 1861
+}

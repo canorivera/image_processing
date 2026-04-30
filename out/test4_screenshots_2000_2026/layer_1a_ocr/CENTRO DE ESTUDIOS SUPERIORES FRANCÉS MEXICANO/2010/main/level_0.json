@@ -1,0 +1,637 @@
+{
+  "full_text": "MAY JUN AUG 1,318 captures 26 12 Dac 12 Fel 2026 2009 2010 2011 About this captur Lycée Franco-Mexicain tarifas calendarios dlrectorio francais servicios alumnos bac cafeteria ligas contacto Polaneo Hornen ColPolenco Tel.9138.8080 Coyoacan CPCA310 Tel.5339.0370 FI Introquccion polanco coyoacán Chanteurs du LyCCC malernelle malernelle collede ~noticias Avisos de libros papcleria El Licco Franco Mexicano con cerca Ue 3000 grupo administrado por la Aefe condiciones para",
+  "blocks": [
+    {
+      "text": "MAY",
+      "confidence": 0.891,
+      "bbox": [
+        1661,
+        5,
+        1689,
+        5,
+        1689,
+        17,
+        1661,
+        17
+      ]
+    },
+    {
+      "text": "JUN",
+      "confidence": 0.996,
+      "bbox": [
+        1697,
+        3,
+        1725,
+        3,
+        1725,
+        17,
+        1697,
+        17
+      ]
+    },
+    {
+      "text": "AUG",
+      "confidence": 0.995,
+      "bbox": [
+        1733,
+        3,
+        1763,
+        3,
+        1763,
+        17,
+        1733,
+        17
+      ]
+    },
+    {
+      "text": "1,318 captures",
+      "confidence": 0.451,
+      "bbox": [
+        133,
+        31,
+        221,
+        31,
+        221,
+        47,
+        133,
+        47
+      ]
+    },
+    {
+      "text": "26",
+      "confidence": 1.0,
+      "bbox": [
+        1696,
+        18,
+        1728,
+        18,
+        1728,
+        46,
+        1696,
+        46
+      ]
+    },
+    {
+      "text": "12 Dac",
+      "confidence": 0.48,
+      "bbox": [
+        139,
+        49,
+        171,
+        49,
+        171,
+        61,
+        139,
+        61
+      ]
+    },
+    {
+      "text": "12 Fel 2026",
+      "confidence": 0.604,
+      "bbox": [
+        197,
+        49,
+        249,
+        49,
+        249,
+        61,
+        197,
+        61
+      ]
+    },
+    {
+      "text": "2009",
+      "confidence": 1.0,
+      "bbox": [
+        1661,
+        45,
+        1691,
+        45,
+        1691,
+        61,
+        1661,
+        61
+      ]
+    },
+    {
+      "text": "2010",
+      "confidence": 1.0,
+      "bbox": [
+        1697,
+        45,
+        1727,
+        45,
+        1727,
+        61,
+        1697,
+        61
+      ]
+    },
+    {
+      "text": "2011",
+      "confidence": 1.0,
+      "bbox": [
+        1733,
+        47,
+        1763,
+        47,
+        1763,
+        61,
+        1733,
+        61
+      ]
+    },
+    {
+      "text": "About this captur",
+      "confidence": 0.512,
+      "bbox": [
+        1779,
+        51,
+        1853,
+        51,
+        1853,
+        63,
+        1779,
+        63
+      ]
+    },
+    {
+      "text": "Lycée Franco-Mexicain",
+      "confidence": 0.973,
+      "bbox": [
+        55,
+        68,
+        294,
+        68,
+        294,
+        99,
+        55,
+        99
+      ]
+    },
+    {
+      "text": "tarifas",
+      "confidence": 0.992,
+      "bbox": [
+        463,
+        75,
+        501,
+        75,
+        501,
+        89,
+        463,
+        89
+      ]
+    },
+    {
+      "text": "calendarios",
+      "confidence": 1.0,
+      "bbox": [
+        517,
+        75,
+        577,
+        75,
+        577,
+        89,
+        517,
+        89
+      ]
+    },
+    {
+      "text": "dlrectorio",
+      "confidence": 0.894,
+      "bbox": [
+        593,
+        75,
+        647,
+        75,
+        647,
+        89,
+        593,
+        89
+      ]
+    },
+    {
+      "text": "francais",
+      "confidence": 0.854,
+      "bbox": [
+        689,
+        75,
+        739,
+        75,
+        739,
+        89,
+        689,
+        89
+      ]
+    },
+    {
+      "text": "servicios",
+      "confidence": 0.544,
+      "bbox": [
+        24,
+        104,
+        68,
+        104,
+        68,
+        112,
+        24,
+        112
+      ]
+    },
+    {
+      "text": "alumnos",
+      "confidence": 0.313,
+      "bbox": [
+        104,
+        104,
+        146,
+        104,
+        146,
+        112,
+        104,
+        112
+      ]
+    },
+    {
+      "text": "bac",
+      "confidence": 1.0,
+      "bbox": [
+        167,
+        103,
+        189,
+        103,
+        189,
+        115,
+        167,
+        115
+      ]
+    },
+    {
+      "text": "cafeteria",
+      "confidence": 0.95,
+      "bbox": [
+        201,
+        103,
+        249,
+        103,
+        249,
+        115,
+        201,
+        115
+      ]
+    },
+    {
+      "text": "ligas",
+      "confidence": 0.937,
+      "bbox": [
+        267,
+        103,
+        293,
+        103,
+        293,
+        117,
+        267,
+        117
+      ]
+    },
+    {
+      "text": "contacto",
+      "confidence": 0.943,
+      "bbox": [
+        308,
+        104,
+        350,
+        104,
+        350,
+        112,
+        308,
+        112
+      ]
+    },
+    {
+      "text": "Polaneo",
+      "confidence": 0.48,
+      "bbox": [
+        24,
+        126,
+        60,
+        126,
+        60,
+        134,
+        24,
+        134
+      ]
+    },
+    {
+      "text": "Hornen",
+      "confidence": 0.635,
+      "bbox": [
+        68,
+        126,
+        100,
+        126,
+        100,
+        134,
+        68,
+        134
+      ]
+    },
+    {
+      "text": "ColPolenco",
+      "confidence": 0.527,
+      "bbox": [
+        128,
+        126,
+        174,
+        126,
+        174,
+        134,
+        128,
+        134
+      ]
+    },
+    {
+      "text": "Tel.9138.8080",
+      "confidence": 0.646,
+      "bbox": [
+        281,
+        125,
+        349,
+        125,
+        349,
+        137,
+        281,
+        137
+      ]
+    },
+    {
+      "text": "Coyoacan",
+      "confidence": 0.664,
+      "bbox": [
+        364,
+        128,
+        408,
+        128,
+        408,
+        136,
+        364,
+        136
+      ]
+    },
+    {
+      "text": "CPCA310",
+      "confidence": 0.406,
+      "bbox": [
+        639,
+        125,
+        683,
+        125,
+        683,
+        137,
+        639,
+        137
+      ]
+    },
+    {
+      "text": "Tel.5339.0370",
+      "confidence": 0.968,
+      "bbox": [
+        689,
+        125,
+        755,
+        125,
+        755,
+        137,
+        689,
+        137
+      ]
+    },
+    {
+      "text": "FI",
+      "confidence": 0.579,
+      "bbox": [
+        514,
+        146,
+        546,
+        146,
+        546,
+        174,
+        514,
+        174
+      ]
+    },
+    {
+      "text": "Introquccion",
+      "confidence": 0.73,
+      "bbox": [
+        467,
+        175,
+        547,
+        175,
+        547,
+        187,
+        467,
+        187
+      ]
+    },
+    {
+      "text": "polanco",
+      "confidence": 0.998,
+      "bbox": [
+        558,
+        171,
+        623,
+        171,
+        623,
+        189,
+        558,
+        189
+      ]
+    },
+    {
+      "text": "coyoacán",
+      "confidence": 0.987,
+      "bbox": [
+        650,
+        172,
+        727,
+        172,
+        727,
+        189,
+        650,
+        189
+      ]
+    },
+    {
+      "text": "Chanteurs",
+      "confidence": 0.73,
+      "bbox": [
+        856,
+        176,
+        908,
+        176,
+        908,
+        184,
+        856,
+        184
+      ]
+    },
+    {
+      "text": "du LyCCC",
+      "confidence": 0.38,
+      "bbox": [
+        862,
+        186,
+        908,
+        186,
+        908,
+        194,
+        862,
+        194
+      ]
+    },
+    {
+      "text": "malernelle",
+      "confidence": 0.473,
+      "bbox": [
+        584,
+        196,
+        634,
+        196,
+        634,
+        204,
+        584,
+        204
+      ]
+    },
+    {
+      "text": "malernelle",
+      "confidence": 0.544,
+      "bbox": [
+        676,
+        196,
+        726,
+        196,
+        726,
+        204,
+        676,
+        204
+      ]
+    },
+    {
+      "text": "collede",
+      "confidence": 0.529,
+      "bbox": [
+        692,
+        216,
+        726,
+        216,
+        726,
+        224,
+        692,
+        224
+      ]
+    },
+    {
+      "text": "~noticias",
+      "confidence": 0.695,
+      "bbox": [
+        373,
+        287,
+        469,
+        287,
+        469,
+        307,
+        373,
+        307
+      ]
+    },
+    {
+      "text": "Avisos de libros",
+      "confidence": 0.827,
+      "bbox": [
+        505,
+        297,
+        607,
+        297,
+        607,
+        311,
+        505,
+        311
+      ]
+    },
+    {
+      "text": "papcleria",
+      "confidence": 0.634,
+      "bbox": [
+        617,
+        299,
+        679,
+        299,
+        679,
+        313,
+        617,
+        313
+      ]
+    },
+    {
+      "text": "El Licco Franco Mexicano",
+      "confidence": 0.718,
+      "bbox": [
+        485,
+        317,
+        605,
+        317,
+        605,
+        329,
+        485,
+        329
+      ]
+    },
+    {
+      "text": "con cerca Ue 3000",
+      "confidence": 0.645,
+      "bbox": [
+        625,
+        319,
+        715,
+        319,
+        715,
+        331,
+        625,
+        331
+      ]
+    },
+    {
+      "text": "grupo administrado por la Aefe",
+      "confidence": 0.447,
+      "bbox": [
+        495,
+        357,
+        651,
+        357,
+        651,
+        369,
+        495,
+        369
+      ]
+    },
+    {
+      "text": "condiciones para",
+      "confidence": 0.818,
+      "bbox": [
+        485,
+        397,
+        569,
+        397,
+        569,
+        409,
+        485,
+        409
+      ]
+    }
+  ],
+  "image_height": 780,
+  "image_width": 1876
+}
